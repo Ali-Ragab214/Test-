@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="audio.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<div class="AudioCont">
+
+    <audio id="audio" >
+        <source src="Images/38n.mp3" ]>
+    </audio>
+
+    
+    <input type="range" id="timeInp" min="0" step="1">
+<span id="currentTime">0:00</span>
+    <br><br>
+
+    <button id="btn1" onclick="PrevAud()">
+        <i class="fa-solid fa-backward"></i> 
+    </button>
+
+    <button id="btn2" onclick="playAud()">
+        <i class="fa-solid fa-circle-play"></i> 
+    </button>
+
+    <button id="btn3" onclick="pauseAud()">
+        <i class="fa-solid fa-circle-pause"></i>
+    </button>
+
+    <button id="btn4" onclick="NextAud()">
+        <i class="fa-solid fa-forward"></i> 
+    </button>
+
+    <br><br>
+    <button id="muted" onclick="MuteSound()">
+        <i class="fa-solid fa-volume-high"></i> 
+    </button>
+    <input type="range" id="volumeInp" min="0" max="1" step="0.1">
+
+    <select id="speed">
+        <option value="0.5">0.5</option>
+        <option value="1" selected autofocus="">1</option>
+        <option value="1.25">1.25</option>
+        <option value="1.5">1.5</option>
+        <option value="2">2</option>
+    </select>
+
+</div>
+
+<script src="audio.js"></script>
+
+</body>
+</html>
